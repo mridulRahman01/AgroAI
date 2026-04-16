@@ -382,3 +382,40 @@ AgroGuard's immediate roadmap promises transformative scaling expanding native o
 2.  **Autonomous Drone Mapping Protocols:** Synchronizing visual backend APIs matching automated farm drones capturing overhead topological imagery uploading perfectly feeding our backend systems executing macro-disease detection scanning entire acreages rapidly mapping matrices securely.
 3.  **Real-Time Agricultural Trade Marketplace API:** Linking third-party wholesale supply markets fetching identical daily price analytics natively pushing farmers optimal sales algorithms mapping maximized dynamic profit outputs correctly reliably efficiently handling supply constraints properly securely. 
 4.  **Multilingual Vernacular Native AI Translation:** Upgrading the Chashi Chatbot securely implementing Google Translate audio APIs translating complex prompts interpreting rural dialect arrays securely ensuring zero friction navigating complex agrarian vocabularies fundamentally accommodating universal farmer demographics natively accurately safely.
+
+---
+
+## 10. Appendices
+
+### Appendix A: GitHub Repository & Live Platform
+*   **Live Production Application:** [https://www.agroai.online](https://www.agroai.online)
+*   **Version Control Repository:** [https://github.com/mridulRahman01/AgroAI](https://github.com/mridulRahman01/AgroAI)
+
+### Appendix B: Installation & Setup Guide
+To securely orchestrate the AgroGuard AI system locally on a developer workstation, execute the following command-line operations:
+
+1. **Clone the Repository**
+   Using your command line, pull down the active GitHub branch:
+   ```bash
+   git clone https://github.com/mridulRahman01/AgroAI.git
+   cd AgroAI
+   ```
+2. **Install Node.js Ecosystem Dependencies**
+   Ensure an active Node.js (`v18.17+`) instance is installed on the machine globally:
+   ```bash
+   npm install
+   ```
+3. **Configure Local Environment Keys**
+   Create a `.env.local` file in the root workspace replicating the identical system parameters:
+   ```env
+   NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
+   NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+   GEMINI_API_KEY=your_gemini_token
+   NEXT_PUBLIC_SITE_URL=http://localhost:3000
+   ```
+4. **Boot Up Development Matrix**
+   Execute the Next.js runtime locally:
+   ```bash
+   npm run dev
+   ```
+   Navigate directly to `http://localhost:3000` via your local browser to access the dashboard ecosystems.
